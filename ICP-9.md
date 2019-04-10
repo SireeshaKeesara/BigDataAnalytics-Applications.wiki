@@ -16,7 +16,7 @@ Output:
 
 ![](https://github.com/SireeshaKeesara/BigDataAnalytics-Applications/blob/master/ICp%209/screenshots/Screenshot%20(116).png)
 
-https://github.com/SireeshaKeesara/BigDataAnalytics-Applications/blob/master/ICp%209/screenshots/Screenshot%20(117).png
+![](https://github.com/SireeshaKeesara/BigDataAnalytics-Applications/blob/master/ICp%209/screenshots/Screenshot%20(117).png)
 ## **Hyper Parameters**
  Training epochs = 15
 ## **Network Structure**
